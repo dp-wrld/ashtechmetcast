@@ -139,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       status.textContent =
-        'Thank you! Your inquiry for Ashtech Metcast has been recorded. Our engineering team (+91 85111 11648) will respond within 24 hours.';
+        'Thank you! Your inquiry for Ashtech Metcast has been recorded. Our engineering team (+91 81400 72069 / +91 85111 11648) will respond within 24 hours.';
       status.className = 'form-status is-success';
       if (onSuccessReset) form.reset();
     });
