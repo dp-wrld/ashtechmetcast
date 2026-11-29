@@ -555,7 +555,7 @@ a {
 /* Contact Grid */
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -564,6 +564,16 @@ a {
   border: 1px solid var(--border);
   border-left: 4px solid var(--teal);
   padding: 22px;
+}
+
+.contact-box__role {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--teal);
+  margin-bottom: 4px;
 }
 
 .contact-box--full {
